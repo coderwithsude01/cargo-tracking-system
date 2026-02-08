@@ -1,0 +1,17 @@
+# Java
+target/
+bin/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Database & config
+application.properties
+application.yml
+
+# OS
+.DS_Store
+
